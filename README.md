@@ -2,7 +2,7 @@
 
 First observational confrontation of the Finite Validation programme with astrophysical data.
 
-**Companion to:** I. Denysov, *Finite Validation: Programme Status and a First Observational Bound*, United Field Initiative, 2026. DOI: [to be assigned after Zenodo deposit]
+**Companion to:** I. Denysov, *Finite Validation: Programme Status and a First Observational Bound*, United Field Initiative, 2026. DOI: [https://doi.org/10.5281/zenodo.20666777]
 
 Programme series: [Foundational](https://doi.org/10.5281/zenodo.20531237) · [Paper 1](https://doi.org/10.5281/zenodo.20633926) · [Paper 2](https://doi.org/10.5281/zenodo.20634290) · [Paper 3](https://doi.org/10.5281/zenodo.20640511) · [Paper 4](https://doi.org/10.5281/zenodo.20657843) · [Paper 5](https://doi.org/10.5281/zenodo.20664785)
 
